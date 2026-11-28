@@ -1,0 +1,4 @@
+revise :
+1.master theorem
+2.time complexity conditions
+3.fibonacci using dp
